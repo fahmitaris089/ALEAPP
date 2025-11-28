@@ -2,5 +2,5 @@
 # These modules are deselected by default in the GUI.
 
 modules_to_exclude = [
-    'walStrings'
+    'walStrings','webhist','webhist_chrome','webhist_edge','webhist_firefox',
 ]
